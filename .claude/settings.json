@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe 도구/점검도구.py:*)",
+      "Bash(.venv/Scripts/python.exe 도구/반영도구.py:*)",
+      "Bash(.venv/Scripts/python.exe 도구/주간도구.py:*)",
+      "Bash(.venv/Scripts/python.exe 도구/현황도구.py:*)",
+      "Write(./출력/**)"
+    ],
+    "deny": [
+      "Edit(./입력/**)",
+      "Write(./입력/**)",
+      "Edit(./기준/**)",
+      "Write(./기준/**)",
+      "Edit(./장부/**)",
+      "Write(./장부/**)",
+      "Read(../Workhistory_정답지/**)"
+    ]
+  }
+}
